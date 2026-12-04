@@ -14,7 +14,7 @@
       "repo": "Mamihouse.co",
       "branch": "main",
       "path": "db.json",
-      "lastSyncedAt": "2026-12-04T07:14:14.031Z"
+      "lastSyncedAt": "2026-12-04T13:41:46.331Z"
     },
     "bankConfig": {
       "bankId": "VCB",
@@ -690,8 +690,8 @@
       "title": "Đơn hàng mới #ORD-261204-502",
       "message": "Lê Phan Như Quỳnh (0376456104) vừa đặt 1 sản phẩm • Tổng: 340.000₫",
       "createdAt": "2026-12-04 07:04",
-      "read": false
+      "read": true
     }
   ],
-  "lastUpdated": 1796368454031
+  "lastUpdated": 1796391706331
 }
