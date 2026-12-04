@@ -14,7 +14,7 @@
       "repo": "Mamihouse.co",
       "branch": "main",
       "path": "db.json",
-      "lastSyncedAt": "2026-12-04T02:50:45.892Z"
+      "lastSyncedAt": "2026-12-04T02:50:51.771Z"
     },
     "bankConfig": {
       "bankId": "VCB",
@@ -244,7 +244,7 @@
       "shippingAddress": "Việt Nam (Cập nhật địa chỉ cửa hàng/kho tại Admin CMS)",
       "note": "",
       "paymentMethod": "COD",
-      "status": "Chờ xác nhận",
+      "status": "Đã xác nhận",
       "items": [
         {
           "productId": "prod-1795000721082",
@@ -445,5 +445,5 @@
     }
   ],
   "contactMessages": [],
-  "lastUpdated": 1796352645892
+  "lastUpdated": 1796352651771
 }
