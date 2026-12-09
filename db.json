@@ -14,7 +14,7 @@
       "repo": "Mamihouse.co",
       "branch": "main",
       "path": "db.json",
-      "lastSyncedAt": "2026-12-09T08:24:53.474Z"
+      "lastSyncedAt": "2026-12-09T08:28:34.695Z"
     },
     "bankConfig": {
       "bankId": "VCB",
@@ -189,13 +189,13 @@
     {
       "id": "prod-tiktok-1",
       "sku": "MH-TTS-001",
-      "name": "[Khung sản phẩm TikTok Shop #01] — VHealth Hương Socola 500g – Thực Phẩm Bổ Sung Dinh Dưỡng Tiện Lợi, Bổ Sung Dưỡng Chất",
-      "slug": "khung-san-pham-tiktok-shop-01-vhealth-huong-socola-500g-thuc-pham-bo-sung-dinh-duong-tien-loi-bo-sung-duong-chat",
+      "name": "[Khung sản phẩm TikTok Shop #01] — VHealth Socola 500g – Thực Phẩm Bổ Sung Dinh Dưỡng Tiện Lợi, Bổ Sung Dưỡng Chất",
+      "slug": "khung-san-pham-tiktok-shop-01-vhealth-socola-500g-thuc-pham-bo-sung-dinh-duong-tien-loi-bo-sung-duong-chat",
       "category": "cat-do-uong",
       "brand": "MAMI HOUSE",
       "price": 650000,
-      "originalPrice": 653000,
-      "stock": 50,
+      "originalPrice": 680000,
+      "stock": 100,
       "soldCount": "Cập nhật từ Admin",
       "rating": 5,
       "reviewCount": 1,
@@ -214,10 +214,9 @@
       ],
       "videoUrl": "",
       "variants": [
-        "Phân loại tiêu chuẩn (Cập nhật tại Admin)",
-        "Combo tiết kiệm"
+        "Hỗ trợ calo"
       ],
-      "shortDescription": "🍫 VHEALTH HƯƠNG SOCOLA – DINH DƯỠNG TIỆN LỢI MỖI NGÀY\n\nBạn bận rộn, không có nhiều thời gian chuẩn bị bữa ăn nhưng vẫn muốn quan tâm đến chế độ dinh dưỡng và vóc dáng?\n\nVHealth hương Socola là lựa chọn bổ sung dinh dưỡng tiện lợi với công thức kết hợp:\n\n* 🌾 Yến mạch: Bổ sung chất xơ.\n* 🌱 Protein thực vật: Từ đậu Hà Lan và hỗn hợp các loại hạt.\n* 💚 Chất xơ hòa tan FOS, Inulin: Bổ sung chất xơ cho khẩu phần hằng ngày.\n* ✨ Vitamin và khoáng chất: Bổ sung các dưỡng chất thiết yếu.\n\nƯU ĐIỂM NỔI BẬT\n\n* Pha nhanh chỉ với khoảng 150ml nước.\n* Dạng gói 25g nhỏ gọn, dễ mang theo.\n* Hương socola thơm ngon, dễ thưởng thức.\n* Phù hợp bổ sung vào chế độ dinh dưỡng hằng ngày.\n* Có thể cân nhắc trong chế độ ăn kiểm soát cân nặng khi tính toán tổng năng lượng khẩu phần.\n\n📦 Quy cách: Hộp 500g (20 gói x 25g).\n\nVHealth – Giải pháp bổ sung dinh dưỡng tiện lợi cho nhịp sống hiện đại!",
+      "shortDescription": "VHEALTH  SOCOLA – DINH DƯỠNG TIỆN LỢI MỖI NGÀY\n\nBạn bận rộn, không có nhiều thời gian chuẩn bị bữa ăn nhưng vẫn muốn quan tâm đến chế độ dinh dưỡng và vóc dáng?\n\nVHealth hương Socola là lựa chọn bổ sung dinh dưỡng tiện lợi với công thức kết hợp:\n\n* 🌾 Yến mạch: Bổ sung chất xơ.\n* 🌱 Protein thực vật: Từ đậu Hà Lan và hỗn hợp các loại hạt.\n* 💚 Chất xơ hòa tan FOS, Inulin: Bổ sung chất xơ cho khẩu phần hằng ngày.\n* ✨ Vitamin và khoáng chất: Bổ sung các dưỡng chất thiết yếu.\n\nƯU ĐIỂM NỔI BẬT\n\n* Pha nhanh chỉ với khoảng 150ml nước.\n* Dạng gói 25g nhỏ gọn, dễ mang theo.\n* Hương socola thơm ngon, dễ thưởng thức.\n* Phù hợp bổ sung vào chế độ dinh dưỡng hằng ngày.\n* Có thể cân nhắc trong chế độ ăn kiểm soát cân nặng khi tính toán tổng năng lượng khẩu phần.\n\n📦 Quy cách: Hộp 500g (20 gói x 25g).\n\nVHealth – Giải pháp bổ sung dinh dưỡng tiện lợi cho nhịp sống hiện đại!",
       "detailedDescription": "🍫 VHEALTH HƯƠNG SOCOLA 500G – DINH DƯỠNG TIỆN LỢI, CHĂM SÓC SỨC KHỎE MỖI NGÀY\n\nBữa ăn phụ dinh dưỡng – Giải pháp tiện lợi cho người bận rộn và người quan tâm đến chế độ ăn uống cân bằng!\n\n1. GIỚI THIỆU SẢN PHẨM\n\nVHealth hương Socola là thực phẩm bổ sung dinh dưỡng dạng bột, kết hợp nhiều thành phần từ ngũ cốc, các loại hạt, protein thực vật, chất xơ hòa tan, vitamin, khoáng chất và một số thành phần thảo dược.\n\nVới hương vị socola thơm ngon, dễ pha chế và đóng gói thành từng gói nhỏ 25g, VHealth giúp việc bổ sung dinh dưỡng hằng ngày trở nên đơn giản, nhanh chóng và thuận tiện hơn.\n\n2. THÀNH PHẦN NỔI BẬT\n\n🌾 YẾN MẠCH: Bổ sung chất xơ, góp phần làm phong phú khẩu phần dinh dưỡng.\n\n🌱 PROTEIN ĐẬU HÀ LAN: Bổ sung protein có nguồn gốc thực vật, hỗ trợ đáp ứng nhu cầu protein hằng ngày.\n\n🥜 HỖN HỢP CÁC LOẠI HẠT: Gồm gạo tẻ, đậu nành, đậu xanh, đậu lăng, hạnh nhân và đậu Hà Lan, bổ sung đa dạng nguyên liệu dinh dưỡng.\n\n💚 CHẤT XƠ HÒA TAN FOS VÀ INULIN: Bổ sung chất xơ vào chế độ ăn uống hằng ngày.\n\n✨ VITAMIN VÀ KHOÁNG CHẤT: Vitamin B1, B2, B6, vitamin C, canxi, magie và kẽm, góp phần bổ sung các vi chất thiết yếu.\n\n🌿 THÀNH PHẦN ĐẶC TRƯNG: Hoàng kỳ, Đảng sâm, Nấm Chaga, Nấm hầu thủ, tảo Nannochloropsis và IMCDeltaImmune®.\n\n3. ƯU ĐIỂM NỔI BẬT\n\n* Dạng bột dễ pha, tiết kiệm thời gian chuẩn bị.\n* Đóng gói riêng từng gói 25g, tiện mang theo khi đi làm, đi học hoặc đi du lịch.\n* Có thể pha cùng nước lọc, sữa hoặc nước hoa quả.\n* Hương socola thơm ngon, dễ thưởng thức.\n* Kết hợp nhiều nhóm thành phần dinh dưỡng trong một sản phẩm.\n* Phù hợp để bổ sung vào bữa ăn phụ hoặc khẩu phần ăn hằng ngày.\n\n4. NHÓM ĐỐI TƯỢNG SỬ DỤNG\n\nVHealth phù hợp với:\n\n* Người trưởng thành có nhu cầu bổ sung dinh dưỡng.\n* Người bận rộn, ít thời gian chuẩn bị bữa ăn phụ.\n* Người quan tâm đến chế độ ăn uống cân bằng và kiểm soát cân nặng.\n* Người muốn bổ sung thêm protein thực vật, chất xơ, vitamin và khoáng chất.\n* Trẻ em từ 6 tuổi trở lên.\n\nĐối với người cần kiểm soát đường huyết: Nên kiểm tra thành phần carbohydrate và đường trong khẩu phần trước khi sử dụng, đồng thời tham khảo ý kiến chuyên gia dinh dưỡng hoặc bác sĩ. Không nên tự ý dùng sản phẩm thay thế bữa ăn hoặc thuốc điều trị.\n\n5. CÁCH SỬ DỤNG\n\n* Mỗi lần pha 1 gói 25g với khoảng 150ml nước.\n* Có thể pha với nước lọc, sữa hoặc nước hoa quả.\n* Khuấy đều và thưởng thức, ngon hơn khi pha với nước ấm.\n* Người lớn có thể sử dụng 1–3 gói/ngày hoặc theo nhu cầu sử dụng được hướng dẫn.\n\n6. QUY CÁCH ĐÓNG GÓI\n\n📦 Khối lượng tịnh: 500g/hộp.\n\n20 gói x 25g/gói.\n\nXuất xứ: Việt Nam.\n\n💚 VHEALTH – DINH DƯỠNG TIỆN LỢI, CHỦ ĐỘNG CHĂM SÓC SỨC KHỎE MỖI NGÀY!\n\nMột lựa chọn bổ sung dinh dưỡng nhanh gọn cho cuộc sống hiện đại, giúp bạn chủ động hơn trong việc chăm sóc khẩu phần ăn mỗi ngày.\n\nLưu ý: Đây là thực phẩm bổ sung, không phải thuốc và không có tác dụng thay thế thuốc chữa bệnh.",
       "ingredients": "Mỗi gói 25g chứa:\n\nKem không sữa (non dairy creamer); bột hỗn hợp các hạt (Gạo tẻ, đậu nành, đậu xanh, đậu lăng, hạnh nhân, đậu Hà Lan); Maltodextrin; Protein đậu Hà Lan; chất xơ hòa tan (FOS (oligofructose), Inulin); bột sữa gầy; Yến mạch; bột ca cao; chất tạo ngọt tự nhiên (Fructose); hương liệu thực phẩm tổng hợp (hương socola, hương vani); Chất làm dày (gôm gua, gôm xanthan); Hoàng kỳ (Astragalus membranaceus); Canxi (từ tảo biển) 125mg; Natri clorid; Đảng sâm (Codonopsis pilosula); chất chống đông vón (silicon dioxide); Immulata (Nấm hầu thủ, Tảo Nannochloropsis sp. tươi, lactose monohydrate); Vitamin C 15mg; Nấm Chaga (Inonotus obliquus); IMCDeltaImmune® (Vách tế bào Lactobacillus rhamnosus, maltodextrin); bột chiết xuất Nấm ngưu chương chi (Antrodia cinnamomea mycelia); Magiê (dưới dạng Magiê lactat dihydrat) 10mg; chất tạo ngọt tổng hợp (Sucralose); Kẽm (dưới dạng Kẽm gluconat) 2mg; Vitamin B1 (Thiamin mononitrat) 0,5mg; Vitamin B2 (Riboflavin) 0,5mg; Vitamin B6 (Pyridoxin hydroclorid) 0,5mg.",
       "benefits": "",
@@ -725,5 +724,5 @@
       "read": true
     }
   ],
-  "lastUpdated": 1796804693474
+  "lastUpdated": 1796804914695
 }
