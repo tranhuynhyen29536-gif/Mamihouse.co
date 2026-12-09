@@ -14,7 +14,7 @@
       "repo": "Mamihouse.co",
       "branch": "main",
       "path": "db.json",
-      "lastSyncedAt": "2026-12-04T13:41:46.331Z"
+      "lastSyncedAt": "2026-12-09T01:47:35.471Z"
     },
     "bankConfig": {
       "bankId": "VCB",
@@ -693,5 +693,5 @@
       "read": true
     }
   ],
-  "lastUpdated": 1796391706331
+  "lastUpdated": 1796780855471
 }
