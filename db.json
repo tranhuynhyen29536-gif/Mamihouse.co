@@ -14,7 +14,7 @@
       "repo": "Mamihouse.co",
       "branch": "main",
       "path": "db.json",
-      "lastSyncedAt": "2026-12-11T08:45:13.560Z"
+      "lastSyncedAt": "2026-12-14T04:30:21.361Z"
     },
     "bankConfig": {
       "bankId": "VCB",
@@ -469,7 +469,7 @@
       "shippingAddress": "606/7/8/8 khu phố 23, Hồ Ngọc Lãm, An Lạc, TP. HCM",
       "note": "",
       "paymentMethod": "COD",
-      "status": "Chờ xác nhận",
+      "status": "Đã giao",
       "items": [
         {
           "productId": "prod-tiktok-1",
@@ -521,7 +521,7 @@
       "shippingAddress": "12 Cộng Hoà",
       "note": "",
       "paymentMethod": "COD",
-      "status": "Chờ xác nhận",
+      "status": "Đã giao",
       "items": [
         {
           "productId": "prod-tiktok-1",
@@ -744,5 +744,5 @@
       "read": true
     }
   ],
-  "lastUpdated": 1796978713560
+  "lastUpdated": 1797222621361
 }
